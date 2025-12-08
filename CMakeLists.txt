@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 4.0)
+cmake_minimum_required(VERSION 3.10)
 
 set(PROJECT_NAME mc_joystick_plugin)
 set(PROJECT_DESCRIPTION "")
